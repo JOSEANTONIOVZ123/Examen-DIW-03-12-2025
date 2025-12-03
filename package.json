@@ -1,0 +1,15 @@
+{
+  "name": "pokedex-examen",
+  "version": "1.0.0",
+  "description": "Pokedex examen DIW T2",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "José Antonio Villodres Zafra",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.0",
+    "ejs": "^3.1.10"
+  }
+}

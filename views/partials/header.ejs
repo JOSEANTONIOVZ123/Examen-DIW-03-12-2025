@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PokéDex</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="cabecera">
+    <!-- Cabecera con la imagen de fondo-->
+    <div class="cabecera-contenido">
+        <h1>PokéDex</h1>
+        <p>Enciclopedia Pokémon completa</p>
+    </div>
+</header>
+
+<!-- Menú de navegación sencillo con casi todos los tipos de Pokémon-->
+<nav class="nav-tipos" aria-label="Tipos de Pokémon">
+    <ul>
+        <li><a href="/">Todos</a></li>
+        <% tipos.forEach(function(t){ %>
+            <li>
+                <a href="/tipo/<%= t.toLowerCase() %>"><%= t %></a> <!-- Enlace a la página de tipo-->
+            </li>
+        <% }) %>
+    </ul>
+</nav>
+
+<main>

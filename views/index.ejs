@@ -1,0 +1,25 @@
+<%- include('partials/header'); %>
+
+<h2 class="titulo-principal">Pokémon registrados</h2>
+
+<section class="grid-pokemon" aria-label="Listado de Pokémon">
+    <!-- Recorremos todos los pokemons que llegan desde la ruta.-->
+    <% pokemons.forEach(function(pokemon){ %>
+
+        <article class="card">
+            <a href="/<%= pokemon.id %>" class="card-link"> <!-- Enlace a la página de informacion del pokemon-->
+                <img src="<%= pokemon.imagen %>"
+                     alt="Imagen de <%= pokemon.nombre %>"
+                     class="thumbnail"> 
+
+                <div class="card-body">
+                    <p class="card-numero"><%= pokemon.numero %></p>
+                    <h3 class="card-nombre"><%= pokemon.nombre %></h3>
+
+                </div>
+            </a>
+        </article>
+    <% }) %>
+</section>
+
+<%- include('partials/footer'); %>

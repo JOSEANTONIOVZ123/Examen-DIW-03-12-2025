@@ -1,0 +1,29 @@
+<%- include('partials/header'); %>
+
+<section class="pokemon-detalle">
+    <h2><%= pokemon.nombre %></h2>
+    <p class="pokemon-numero"><%= pokemon.numero %></p>
+
+    <p class="pokemon-tipos">
+        <% pokemon.tipo.forEach(function(tipo) { %>
+            <span class="badge-tipo"><%= tipo %></span>
+        <% }); %>
+    </p>
+
+    <!-- Imagen del pokemon-->
+    <img src="<%= pokemon.imagen %>"
+         alt="Imagen de <%= pokemon.nombre %>"
+         class="pokemon-imagen">
+
+    <div class="pokemon-descripcion">
+        <!-- Descripcion del pokemon-->
+        <%- pokemon.descripcion %>
+    </div>
+
+    <!-- Enlace para volver a la página principal-->
+    <p class="volver">
+        <a href="/">Volver a la PokéDex</a>
+    </p>
+</section>
+
+<%- include('partials/footer'); %>

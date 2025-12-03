@@ -1,0 +1,24 @@
+<!-- añadir el header-->
+<%- include('partials/header'); %>
+
+
+<h2 class="titulo-principal">Pokémon de tipo <%= tipo %></h2>
+<!-- Sección con la lista de Pokémon >-->
+<section class="grid-pokemon" aria-label="Pokémon de tipo <%= tipo %>">
+    <% pokemons.forEach(function(pokemon){ %>
+        <article class="card">
+            <a href="/<%= pokemon.id %>" class="card-link"> <!-- Enlace a la página de informacion del pokemon-->
+                <img src="<%= pokemon.imagen %>"
+                     alt="Imagen de <%= pokemon.nombre %>"
+                     class="thumbnail">
+                <div class="card-body">
+                    <p class="card-numero"><%= pokemon.numero %></p>
+                    <h3 class="card-nombre"><%= pokemon.nombre %></h3>
+                </div>
+            </a>
+        </article>
+    <% }) %>
+</section>
+
+<!-- añadir el footer-->
+<%- include('partials/footer'); %>

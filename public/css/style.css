@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f3f3f3;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecera {
+    background-image: url("https://images.pexels.com/photos/7708409/pexels-photo-7708409.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.cabecera h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.cabecera p {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.nav-tipos {
+    background-color: #2846d8;
+}
+
+.nav-tipos ul {
+    list-style: none;
+    margin: 0;
+    padding: 0.3rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-tipos li {
+    margin: 0 0.5rem;
+}
+
+.nav-tipos a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+    display: block;
+}
+
+.nav-tipos a:hover,
+.nav-tipos a:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+main {
+    max-width: 960px;
+    margin: 2rem auto;
+    flex: 1;
+}
+
+.titulo-principal {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* 3 tarjetas por fila, centradas */
+.grid-pokemon {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 1rem;
+    row-gap: 3rem;
+}
+
+.card {
+    width: 300px;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.card-link {
+    display: block;
+    padding: 1rem;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.thumbnail {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+.card-body {
+    margin-top: 1rem;
+}
+
+.card-numero {
+    font-size: 0.8rem;
+    color: #666;
+    margin: 0;
+}
+
+.card-nombre {
+    margin: 0.2rem 0 0;
+}
+
+.pokemon-detalle {
+    max-width: 960px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.pokemon-imagen {
+    width: 800px;
+    height: 400px;
+    object-fit: contain;
+    display: block;
+    margin: 1.5rem auto;
+}
+
+.pokemon-descripcion {
+    text-align: left;
+    margin-top: 1rem;
+}
+
+.badge-tipo {
+    display: inline-block;
+    margin: 0 0.3rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background-color: #eee;
+}
+
+.volver {
+    margin-top: 2rem;
+}
+
+.footer {
+    background-color: #333;
+    color: #eee;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    margin-top: 3rem;
+}
